@@ -88,3 +88,4 @@ echo "ga $(curl -k -sS --connect-timeout 6 -m 8 --resolve cams.aquanow.com:443:3
 echo "=== controls ==="
 for u in https://cams.cert.aquanow.com/api/status https://cams.dev.aquanow.com/api/status https://api.aquanow.com/v1/zzz https://api.aquanow.io/trades/v1/order?symbol=BTC-USD; do echo "ctl $u $(curl -k -sS --connect-timeout 6 -m 10 -o /dev/null -w 'code=%{http_code} connect=%{time_connect}' "$u" 2>&1 | tr '\n' ' ')"; done
 echo "REPORT_END"
+# probe touch 2
